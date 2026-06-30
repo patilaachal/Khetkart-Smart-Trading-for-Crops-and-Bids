@@ -60,7 +60,7 @@ package.json
 ### Clone the Repository
 
 bash
-git clone https://github.com/patilaachal/Khetkart-Smart Trading for Crops and Bids.git
+git clone https://github.com/patilaachal/Khetkart-SmartTradingforCropsandBids.git
 
 
 ### Install Dependencies
